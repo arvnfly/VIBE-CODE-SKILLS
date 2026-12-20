@@ -98,11 +98,7 @@ Install VIBE-CODE Skills into any existing project in 3 seconds:
 Run instantly without cloning or local installation:
 
 ```bash
-# Run directly from GitHub repository (no npm registry wait)
 npx github:arvnfly/VIBE-CODE-SKILLS
-
-# Or via npm package (once published):
-npx vibe-code-skills
 ```
 
 ### CLI Commands & Advanced Flags
